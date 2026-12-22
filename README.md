@@ -2,16 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e3f2fd,50:90caf9,100:42a5f5&height=180&section=header&text=HEZEKIAH+M.+MUNENE&fontSize=40&fontColor=0d47a1&fontAlignY=38&desc=Mobile+Application+Engineer+%7C+AWS+%7C+GCP+%7C+Flutter&descAlignY=58&descColor=1565c0&animation=fadeIn" />
 </p>
 
-# Hi there,
-
-I am a Final-year Informatics and Computer Science student at Strathmore University building production-grade mobile applications in Flutter/Dart. I'm drawn to problems at the intersection of mobile UX, real-world data, and backend integration — particularly where the solution has to work reliably for real people in real environments.
-
-- **Current Focus:** Building a fraud-resistant caregiver visit verification system for Mzazi Care — integrating GPS geofencing, FaceNet512 biometric co-presence detection, and an on-device acoustic cognitive monitoring pipeline (TFLite) trained on the DementiaNet corpus.
-- **Learning & Exploration:** Classical ML pipelines for audio (MFCCs, spectral features, openSMILE), TFLite model export and on-device inference, and Supabase Row Level Security patterns for tamper-resistant audit trails.
-- **Core Interests:** Cross-platform mobile engineering, geo-aware applications, fintech/M-Pesa integrations, and applied ML on mobile.
-
----
-
 ## Technical Ecosystem
 
 ### Languages
