@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e3f2fd,50:90caf9,100:42a5f5&height=180&section=header&text=HEZEKIAH+M.+MUNENE&fontSize=40&fontColor=0d47a1&fontAlignY=38&desc=Mobile+Application+Engineer+%7C+AWS+%7C+GCP+%7C+Flutter&descAlignY=58&descColor=1565c0&animation=fadeIn" />
-</p>
-
 ## Technical Ecosystem
 
 ### Languages
